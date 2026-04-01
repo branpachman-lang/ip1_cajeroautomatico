@@ -1,0 +1,69 @@
+.contenido {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 10px;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+
+    img {
+        width: 100px;
+        height: 100px;
+    }
+
+    margin: 20px;
+    padding: 10px;
+}
+
+.boton {
+    width: 150px;
+    height: 50px;
+    margin: 20px;
+    padding: 10px;
+    background-color: rgb(8, 8, 115);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.caja {
+    display: flex;
+    justify-content: left;
+    gap: 10px;
+}
+
+#texto_monto {
+    width: 200px;
+    height: 30px;
+    margin: 10px;
+    padding: 10px;
+    border: 5px solid rgb(13, 13, 121);
+    border-radius: 10px;
+    cursor: pointer;
+}
+p{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    text-align: center;
+    border: 2px solid rgb(13, 13, 121);
+    border-radius: 10px;
+}
+.monto{
+    border: 2px solid rgb(13, 13, 121);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
